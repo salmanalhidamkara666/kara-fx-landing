@@ -1,0 +1,40 @@
+/*
+Theme Name: KARA FX Premium
+Theme URI: https://karafx.com
+Author: AI Studio Build
+Description: A premium institutional personal brand theme for Forex educational brands.
+Version: 1.0.0
+Author URI: https://ai.studio
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: kara-fx
+*/
+
+// KARA FX Theme Configuration
+// 
+// IMPORTANT SETUP STEPS:
+// 1. After activating the theme, go to "Settings" > "Reading" in WordPress.
+// 2. Select "A static page" for your homepage.
+// 3. Choose a page (create a blank one called "Home" if needed) to be your Front page.
+// 4. This will trigger the dedicated front-page.php template for a premium experience.
+// 5. To import the 100+ articles, use the included "content-import-kara-fx.xml" file 
+//    via "Tools" > "Import" > "WordPress" in your WP Admin.
+
+/* Custom Base resets and tokens */
+:root {
+    --primary: #0E9F6E;
+    --primary-dark: #0B5D46;
+    --primary-soft: #EAF8F2;
+    --text-main: #111827;
+    --text-sec: #6B7280;
+    --radius: 18px;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    color: var(--text-main);
+}
+
+h1, h2, h3, h4 {
+    font-family: 'Poppins', sans-serif;
+}

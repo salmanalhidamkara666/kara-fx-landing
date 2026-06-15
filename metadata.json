@@ -1,0 +1,6 @@
+{
+  "name": "KARA FX",
+  "description": "Premium personal forex trading brand focused on education, probability, risk management, and discipline. Specializing in XAU/USD M5 scalping.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
